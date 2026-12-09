@@ -19,4 +19,4 @@
   This is a composite journey, not a fully observed sequence. The competitor workaround itself may be more efficient; the wasted effort occurs before switching.
 - **Core frustration: where the process feels most "broken":** Access to over 15,000 titles does not translate into a confident viewing decision. Users must look elsewhere for meaningful discovery, undermining subscription value and threatening retention.
 - **The evidence: a quote or behavior from the research:** UXR-04: “I cancelled last year. It became a warehouse. Volume went up, quality of my evenings went down. A competitor emails me two hand-picked films a week and I watch both.” UXR-02: “I'm not a genre, I'm a person. I miss when a human curator would surface a hidden gem.” UXR-10: “I trust a recommendation from a friend more than the algorithm.” BUG-1091 documents repetitive recommendations; BUG-1080 documents irrelevant descriptive search.
-- **Your journey map: a shareable link or the map file you committed:** [Future State Journey Map](future-state-journey.md)
+- **Your journey map: a shareable link or the map file you committed:** [Future State Journey Map](journey-map.html)
